@@ -8,7 +8,7 @@ Schermafbeelding 2021-11-03 om 12 42 37
 
 # Bouwfase
 In de bouwfase hebben ik vooral opgelet om gebruik te maken van : cascade, inheritence en semantiek.
-
+ ![](https://user-images.githubusercontent.com/76013244/140654987-0f843897-12c3-4f95-8ab5-c046428db438.png)
 # Integreren
 Bij de integreer fase heb ik feedback gezocht bij de opdrachtegever( wat kan beter).
 
